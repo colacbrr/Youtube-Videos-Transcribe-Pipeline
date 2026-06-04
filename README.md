@@ -125,3 +125,4 @@ reports/                      # JSON metric summaries, confusion matrices, train
 - **Empty datasets**: make sure `python3 pipeline.py stage` ran after scraping. It creates the processed CSVs.
 - **Stratification errors**: every label needs at least two samples; lower `--test-size` / `--validation-size` or label more data.
 - **TensorFlow install issues**: you can skip `train_lstm.py` until the environment is ready; the TF-IDF baseline remains available.
+# Youtube-Videos-Transcribe-Pipeline
