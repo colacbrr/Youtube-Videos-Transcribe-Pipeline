@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+.DS_Store
+.venv/
+logs/
+artifacts/
+reports/
+data/raw/
+data/raw/**
+backup/
+node_modules/
+*.keras
+*.joblib
+*.pkl

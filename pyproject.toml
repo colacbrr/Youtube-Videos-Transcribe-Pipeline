@@ -1,0 +1,13 @@
+[project]
+name = "youtube-videos-transcribe-pipeline"
+version = "0.1.0"
+description = "Local pipeline for collecting YouTube captions, preparing transcript datasets, and training baseline NLP classifiers."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
