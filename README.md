@@ -1,5 +1,7 @@
 # YouTube Videos Transcribe Pipeline
 
+Portfolio case study: https://cristiancolacel.com/projects/youtube-transcript-pipeline
+
 ## Overview
 - Automate transcript extraction for a curated list of YouTube URLs.
 - Normalise, deduplicate, and split transcripts into labelled vs. to-label corpora.
